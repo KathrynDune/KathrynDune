@@ -1,16 +1,36 @@
-## Hi there 👋
+# Yo, I'm KathrynDune 👋
 
-<!--
-**KathrynDune/KathrynDune** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack engineer · Greek & Romanian
 
-Here are some ideas to get you started:
+> Researcher | Python | drones
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I'm up to
+
+- 🧪 Exploring automation
+- 📚 Learning Rust and Dart
+
+### On my radar
+
+- performance
+- debugging
+
+### Daily drivers
+
+- Ruby
+- Perl
+- Rust & WebAssembly
+- Bash
+- JavaScript
+
+### Away from the keyboard
+
+- Loves digital art
+- Trying to keep the plants alive
+
+### Who am I
+
+- 🗣️ Speaks Dutch, Hebrew & a bit of Slovak
+- 🌱 Learning Portuguese and Catalan
+- 🔭 Currently building a small CLI tool
+
+_Thanks for reading — feel free to look around._
